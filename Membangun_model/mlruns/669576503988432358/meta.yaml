@@ -1,0 +1,6 @@
+artifact_location: file:///mnt/d/project/6.%20Membangun%20Sistem%20Machine%20Learning/Membangun_model/mlruns/669576503988432358
+creation_time: 1750080454627
+experiment_id: '669576503988432358'
+last_update_time: 1750080454627
+lifecycle_stage: active
+name: Loan_Approval_RF_Basic

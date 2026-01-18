@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'loan_approval_service' # Nama job untuk layanan Anda
+    static_configs:
+      - targets: ['localhost:8000']

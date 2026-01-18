@@ -1,0 +1,30 @@
+digest: da5a5bac
+name: dataset
+profile: '{"num_rows": 28968, "num_elements": 926976}'
+schema: '{"mlflow_colspec": [{"type": "double", "name": "AnnualIncome", "required":
+  true}, {"type": "long", "name": "EmploymentStatus", "required": true}, {"type":
+  "long", "name": "EducationLevel", "required": true}, {"type": "double", "name":
+  "LoanDuration", "required": true}, {"type": "long", "name": "MaritalStatus", "required":
+  true}, {"type": "double", "name": "NumberOfDependents", "required": true}, {"type":
+  "long", "name": "HomeOwnershipStatus", "required": true}, {"type": "double", "name":
+  "MonthlyDebtPayments", "required": true}, {"type": "double", "name": "CreditCardUtilizationRate",
+  "required": true}, {"type": "double", "name": "NumberOfOpenCreditLines", "required":
+  true}, {"type": "double", "name": "NumberOfCreditInquiries", "required": true},
+  {"type": "double", "name": "BankruptcyHistory", "required": true}, {"type": "long",
+  "name": "LoanPurpose", "required": true}, {"type": "double", "name": "PreviousLoanDefaults",
+  "required": true}, {"type": "double", "name": "PaymentHistory", "required": true},
+  {"type": "double", "name": "LengthOfCreditHistory", "required": true}, {"type":
+  "double", "name": "TotalLiabilities", "required": true}, {"type": "double", "name":
+  "MonthlyIncome", "required": true}, {"type": "double", "name": "UtilityBillsPaymentHistory",
+  "required": true}, {"type": "double", "name": "JobTenure", "required": true}, {"type":
+  "double", "name": "NetWorth", "required": true}, {"type": "double", "name": "BaseInterestRate",
+  "required": true}, {"type": "double", "name": "pc1_1", "required": true}, {"type":
+  "double", "name": "pc1_2", "required": true}, {"type": "double", "name": "pc2_1",
+  "required": true}, {"type": "double", "name": "pc2_2", "required": true}, {"type":
+  "double", "name": "pc2_3", "required": true}, {"type": "double", "name": "pc3_1",
+  "required": true}, {"type": "double", "name": "pc3_2", "required": true}, {"type":
+  "double", "name": "pc3_3", "required": true}, {"type": "double", "name": "pc4_1",
+  "required": true}, {"type": "double", "name": "pc4_2", "required": true}]}'
+source: '{"tags": {"mlflow.user": "noir", "mlflow.source.name": "modelling.py", "mlflow.source.type":
+  "LOCAL"}}'
+source_type: code

@@ -1,0 +1,15 @@
+artifact_uri: file:///mnt/d/project/6.%20Membangun%20Sistem%20Machine%20Learning/Membangun_model/mlruns/669576503988432358/7e082908a49a4a33a79670ff27b675ed/artifacts
+end_time: 1750080471953
+entry_point_name: ''
+experiment_id: '669576503988432358'
+lifecycle_stage: active
+run_id: 7e082908a49a4a33a79670ff27b675ed
+run_name: whimsical-steed-173
+run_uuid: 7e082908a49a4a33a79670ff27b675ed
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1750080455041
+status: 3
+tags: []
+user_id: noir
